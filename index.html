@@ -259,7 +259,7 @@ const PRICE = '';   // e.g. '$9.99' to show the price on the Pro card
 // =======================================================
 for (const a of document.querySelectorAll('[data-link]')) {
   const u = LINKS[a.dataset.link];
-  if (u && !u.includes('noahbegz')) { a.href = u; if (/^https:/.test(u)) { a.target = '_blank'; a.rel = 'noopener'; } }
+  if (u && !u.includes('YOUR-GITHUB-' + 'NAME')) { a.href = u; if (/^https:/.test(u)) { a.target = '_blank'; a.rel = 'noopener'; } }
 }
 if (PRICE) document.getElementById('price').innerHTML = `${PRICE}<small>one-time</small>`;
 

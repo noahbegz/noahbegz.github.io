@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Begz Tweaks: Windows tweaks and pro settings for gamers</title>
+<meta name="description" content="Windows tweaks for Fortnite, Siege, CS2 and Valorant players. Every change is backed up and one click undoes it all. 220+ pro and creator settings built in.">
+<meta property="og:title" content="Begz Tweaks"><meta property="og:description" content="Free, undoable Windows tweaks and 220+ pro settings. By noahbegz.">
+<meta property="og:image" content="home.webp"><meta name="theme-color" content="#070A14">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident gamer, honest about every change. Same voice as the app.
+   IDEA: the site is the app's own hero, blown up: the real Begz Tweaks window is the picture.
+   PICTURE: the live app screenshot, tilted on a blue glow, with the begz logo.
+   COLOUR and TYPE: night #070A14, electric blue #2F6BFF lead, yellow #FFD60A pop; Inter Tight 900 lowercase titles + Inter.
+   LAYOUT: nav, hero (title left, app right), trust strip, feature rows, live pro-settings search, free vs pro, FAQ, closing call. */
+:root{color-scheme:dark;--bg:#070A14;--panel:#0D1222;--panel2:#111830;--line:rgba(120,150,255,.16);--ink:#F2F4FB;--mute:#A9B3CF;--dim:#7380A3;
+--accent:#2F6BFF;--ac2:#1B3E94;--lg1:#C9D9FF;--lg3:#1D428E;--lgExtrude:#0E2050;--lgStar:#A6C1FF;--lgTile:#091536;--pop:#FFD60A;--cy:#5CE1FF}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pop);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+h1,h2{font-family:'Inter Tight',sans-serif;font-weight:900;letter-spacing:-.045em;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.4vw,52px)}
+h3{font-size:20px;letter-spacing:-.02em;margin:0 0 6px}
+p{margin:0}
+.grad{background:linear-gradient(100deg,#fff 20%,var(--lg1) 50%,var(--pop) 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--line);background:rgba(255,255,255,.04);transition:filter .15s,transform .1s}
+.btn:hover{filter:brightness(1.15)}.btn:active{transform:translateY(1px)}
+.btn.go{border:0;color:#0A0F1F;background:linear-gradient(135deg,#FFE45C,var(--pop) 55%,#F5B700);box-shadow:0 14px 40px -12px rgba(255,214,10,.55)}
+.btn.blue{border:0;color:#fff;background:linear-gradient(135deg,#5B8CFF,var(--accent) 55%,var(--ac2));box-shadow:0 14px 40px -12px rgba(47,107,255,.6)}
+.btn svg{width:20px;height:20px}
+.sub{color:var(--mute);font-size:clamp(16px,1.4vw,18px);max-width:58ch}
+.small{font-size:13px;color:var(--dim)}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:20;background:rgba(7,10,20,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:22px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;font-size:17px;letter-spacing:-.01em}
+nav.top .links{display:flex;gap:22px;margin-left:auto}
+nav.top .links a{text-decoration:none;color:var(--mute);font-weight:500;font-size:15px}
+nav.top .links a:hover{color:var(--ink)}
+nav.top .btn{min-height:42px;padding:0 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;padding:clamp(40px,7vw,96px) 0 clamp(40px,6vw,80px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto 30%;height:900px;background:radial-gradient(closest-side,rgba(47,107,255,.38),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;right:-10%;bottom:-30%;width:600px;height:600px;background:radial-gradient(closest-side,rgba(255,214,10,.12),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(56px,7.6vw,108px);line-height:.9}
+.hero .sub{margin:22px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px}
+.meta span{display:inline-flex;gap:7px;align-items:center;font-size:13.5px;color:var(--mute)}
+.meta svg{width:16px;height:16px;color:var(--pop)}
+.shot{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(120,150,255,.3);box-shadow:0 40px 120px -30px rgba(47,107,255,.65),0 0 0 1px rgba(255,255,255,.04);background:var(--panel)}
+.shot img{display:block;width:100%;height:auto}
+.hero .shot{transform:perspective(1600px) rotateY(-9deg) rotateX(3deg);transform-origin:left center;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:perspective(1600px) rotateY(-7deg) rotateX(2deg) translateY(-10px)}}
+.wm{width:150px;display:block;margin-bottom:6px;filter:drop-shadow(0 0 24px rgba(47,107,255,.55))}
+
+/* trust strip */
+.strip{border-block:1px solid var(--line);background:linear-gradient(90deg,rgba(47,107,255,.08),rgba(255,214,10,.04))}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-block:24px}
+.strip div{display:flex;gap:12px;align-items:flex-start}
+.strip svg{flex:none;width:26px;height:26px;color:var(--pop)}
+.strip b{display:block;font-size:15px}.strip span{font-size:13.5px;color:var(--mute)}
+
+/* sections */
+section.band{padding:clamp(56px,8vw,110px) 0}
+.head{display:grid;gap:14px;margin-bottom:clamp(28px,4vw,48px);max-width:760px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(22px,3vw,40px) 0}
+.row:nth-child(even) .txt{order:2}
+.row .txt{display:grid;gap:12px}
+.row ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.row li{display:flex;gap:10px;color:var(--mute)}
+.row li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--pop);box-shadow:0 0 10px var(--pop)}
+.games{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.games span{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:var(--lg1)}
+
+/* pro search */
+.pro{border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(47,107,255,.08),transparent 140px),var(--panel);padding:clamp(18px,3vw,28px)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.field{display:flex;align-items:center;gap:8px;height:46px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.03);flex:1 1 240px}
+.field input{flex:1;border:0;outline:0;background:transparent;color:var(--ink);font:16px Inter}
+.field.dpi{flex:0 0 170px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:600 14px Inter;cursor:pointer}
+.tabs button[aria-pressed=true]{border-color:var(--pop);color:var(--pop);background:rgba(255,214,10,.1)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{font-weight:500;color:var(--dim);text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 12px;border-bottom:1px solid rgba(120,150,255,.08);white-space:nowrap}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+td b{font-weight:700}
+td .you{color:var(--pop);font-weight:700}
+.gtag{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:rgba(47,107,255,.16);color:var(--lg1)}
+.lock{all:unset;cursor:pointer;filter:blur(5px);user-select:none;font-weight:700}.lock:hover{filter:blur(3px)}.lock:focus-visible{filter:none;color:transparent;text-shadow:0 0 8px #fff;outline:2px solid var(--pop);border-radius:4px}
+.unlock{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 16px;margin-bottom:14px;border-radius:14px;border:1px solid rgba(255,214,10,.45);background:rgba(255,214,10,.08)}
+.more{margin-top:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:center}
+
+/* free vs pro */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.plan{border-radius:24px;padding:clamp(22px,3vw,32px);border:1px solid var(--line);background:var(--panel);display:grid;gap:16px;align-content:start}
+.plan.pro2{border-color:rgba(255,214,10,.5);background:radial-gradient(90% 70% at 100% 0%,rgba(255,214,10,.14),transparent 60%),var(--panel2);box-shadow:0 30px 90px -40px rgba(255,214,10,.5)}
+.plan .price{font:900 44px/1 'Inter Tight',sans-serif;letter-spacing:-.04em}
+.plan .price small{font:500 15px Inter;color:var(--mute);letter-spacing:0;margin-left:6px}
+.plan ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.plan li{display:flex;gap:10px;align-items:flex-start;color:var(--mute)}
+.plan li svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--accent)}
+.plan.pro2 li svg{color:var(--pop)}
+.plan li b{color:var(--ink);font-weight:600}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:880px}
+details{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:0 20px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:62px;font-weight:600;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 26px Inter;color:var(--pop);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);padding:0 0 18px;max-width:70ch}
+
+/* closing */
+.close{text-align:center;padding:clamp(60px,9vw,120px) 0;background:radial-gradient(60% 80% at 50% 100%,rgba(47,107,255,.3),transparent 70%)}
+.close h2{font-size:clamp(44px,6vw,84px)}
+.close .cta{justify-content:center;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;color:var(--dim);font-size:14px}
+footer a{text-decoration:none;color:var(--mute)}footer a:hover{color:var(--ink)}
+
+@media(max-width:960px){.hero .wrap,.row{grid-template-columns:minmax(0,1fr)}.row:nth-child(even) .txt{order:0}.hero .shot{transform:none;animation:none}.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}nav.top .links{display:none}nav.top .btn{margin-left:auto}}
+@media(max-width:600px){.plans{grid-template-columns:minmax(0,1fr)}.strip .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:clamp(52px,15vw,72px)}.field.dpi{flex:1 1 140px}.hide-sm{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><linearGradient id="bzFire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--lg1)"/><stop offset=".45" style="stop-color:var(--accent)"/><stop offset="1" style="stop-color:var(--lg3)"/></linearGradient>
+<linearGradient id="bzChrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".48" stop-color="#A9AAB6"/><stop offset=".52" stop-color="#3A3A44"/><stop offset=".7" stop-color="#E2E3EA"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+<radialGradient id="bzIconBg" cx="50%" cy="40%" r="70%"><stop offset="0" style="stop-color:var(--lgTile)"/><stop offset="1" stop-color="#07060A"/></radialGradient>
+<clipPath id="bzFront" clipPathUnits="userSpaceOnUse"><rect x="-50" y="120" width="500" height="200"/></clipPath>
+<clipPath id="bzFrontI" clipPathUnits="userSpaceOnUse"><rect x="-50" y="104" width="300" height="200"/></clipPath></defs></svg>
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="brand" href="#top"><svg width="34" height="34" viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="46" fill="url(#bzIconBg)"/><g transform="rotate(-14 100 104)"><ellipse cx="100" cy="104" rx="86" ry="24" fill="none" style="stroke:var(--accent)" stroke-width="6"/></g><g transform="translate(36 0) skewX(-8)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M40 40C36 80 44 120 40 150M42 108C60 84 98 88 98 120C98 150 62 158 42 146" stroke="#07060A" stroke-width="40" transform="translate(5 7)"/><path d="M40 40C36 80 44 120 40 150M42 108C60 84 98 88 98 120C98 150 62 158 42 146" style="stroke:var(--lgExtrude)" stroke-width="28" transform="translate(5 7)"/><path d="M40 40C36 80 44 120 40 150M42 108C60 84 98 88 98 120C98 150 62 158 42 146" stroke="#07060A" stroke-width="40"/><path d="M40 40C36 80 44 120 40 150M42 108C60 84 98 88 98 120C98 150 62 158 42 146" stroke="url(#bzFire)" stroke-width="28"/><path d="M40 40C36 80 44 120 40 150M42 108C60 84 98 88 98 120C98 150 62 158 42 146" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="5" transform="translate(-4 -5)"/></g><g transform="rotate(-14 100 104)"><ellipse cx="100" cy="104" rx="86" ry="24" fill="none" stroke="#07060A" stroke-width="14" clip-path="url(#bzFrontI)"/><ellipse cx="100" cy="104" rx="86" ry="24" fill="none" style="stroke:var(--accent)" stroke-width="6" clip-path="url(#bzFrontI)"/></g><path transform="translate(168 64) scale(1.4)" fill="#FFFFFF" d="M0 -14C2 -3 3 -2 14 0C3 2 2 3 0 14C-2 3 -3 2 -14 0C-3 -2 -2 -3 0 -14Z"/><path transform="translate(150 40) scale(0.55)" style="fill:var(--lgStar)" d="M0 -14C2 -3 3 -2 14 0C3 2 2 3 0 14C-2 3 -3 2 -14 0C-3 -2 -2 -3 0 -14Z"/></svg>Begz Tweaks</a>
+  <div class="links"><a href="#features">Features</a><a href="#pros">Pro settings</a><a href="#pricing">Free vs Pro</a><a href="#faq">FAQ</a></div>
+  <a class="btn blue" data-link="download" href="#download">Download free</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <svg viewBox="0 0 380 270" role="img" aria-label="Begz Tweaks logo" class="wm"><g transform="translate(14 0) skewX(-8)" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-10 190 120)"><ellipse cx="190" cy="120" rx="178" ry="40" style="stroke:var(--accent)" stroke-width="6"/></g><g transform="rotate(-4 68 100)"><path d="M40 40C36 80 44 120 40 150" stroke="#07060A" stroke-width="36" transform="translate(5 7)"/><path d="M42 108C60 84 98 88 98 120C98 150 62 158 42 146" stroke="#07060A" stroke-width="36" transform="translate(5 7)"/><path d="M40 40C36 80 44 120 40 150" style="stroke:var(--lgExtrude)" stroke-width="24" transform="translate(5 7)"/><path d="M42 108C60 84 98 88 98 120C98 150 62 158 42 146" style="stroke:var(--lgExtrude)" stroke-width="24" transform="translate(5 7)"/><path d="M40 40C36 80 44 120 40 150" stroke="#07060A" stroke-width="36"/><path d="M42 108C60 84 98 88 98 120C98 150 62 158 42 146" stroke="#07060A" stroke-width="36"/><path d="M40 40C36 80 44 120 40 150" stroke="url(#bzFire)" stroke-width="24"/><path d="M42 108C60 84 98 88 98 120C98 150 62 158 42 146" stroke="url(#bzFire)" stroke-width="24"/><path d="M40 40C36 80 44 120 40 150" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="4" transform="translate(-3 -4)"/><path d="M42 108C60 84 98 88 98 120C98 150 62 158 42 146" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="4" transform="translate(-3 -4)"/></g><g transform="rotate(3 145 122)"><path d="M122 122H166C168 98 150 88 136 92C116 98 112 126 120 140C130 156 156 156 170 144" stroke="#07060A" stroke-width="36" transform="translate(5 7)"/><path d="M122 122H166C168 98 150 88 136 92C116 98 112 126 120 140C130 156 156 156 170 144" style="stroke:var(--lgExtrude)" stroke-width="24" transform="translate(5 7)"/><path d="M122 122H166C168 98 150 88 136 92C116 98 112 126 120 140C130 156 156 156 170 144" stroke="#07060A" stroke-width="36"/><path d="M122 122H166C168 98 150 88 136 92C116 98 112 126 120 140C130 156 156 156 170 144" stroke="url(#bzFire)" stroke-width="24"/><path d="M122 122H166C168 98 150 88 136 92C116 98 112 126 120 140C130 156 156 156 170 144" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="4" transform="translate(-3 -4)"/></g><g transform="rotate(-2 212 130)"><path d="M232 104C218 86 190 92 190 116C190 138 218 142 232 122" stroke="#07060A" stroke-width="36" transform="translate(5 7)"/><path d="M234 94C236 130 238 160 226 178C214 194 190 190 182 176" stroke="#07060A" stroke-width="36" transform="translate(5 7)"/><path d="M232 104C218 86 190 92 190 116C190 138 218 142 232 122" style="stroke:var(--lgExtrude)" stroke-width="24" transform="translate(5 7)"/><path d="M234 94C236 130 238 160 226 178C214 194 190 190 182 176" style="stroke:var(--lgExtrude)" stroke-width="24" transform="translate(5 7)"/><path d="M232 104C218 86 190 92 190 116C190 138 218 142 232 122" stroke="#07060A" stroke-width="36"/><path d="M234 94C236 130 238 160 226 178C214 194 190 190 182 176" stroke="#07060A" stroke-width="36"/><path d="M232 104C218 86 190 92 190 116C190 138 218 142 232 122" stroke="url(#bzFire)" stroke-width="24"/><path d="M234 94C236 130 238 160 226 178C214 194 190 190 182 176" stroke="url(#bzFire)" stroke-width="24"/><path d="M232 104C218 86 190 92 190 116C190 138 218 142 232 122" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="4" transform="translate(-3 -4)"/><path d="M234 94C236 130 238 160 226 178C214 194 190 190 182 176" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="4" transform="translate(-3 -4)"/></g><g transform="rotate(5 292 120)"><path d="M266 96C280 90 300 94 312 92C298 110 280 132 266 150C282 146 300 150 324 140" stroke="#07060A" stroke-width="36" transform="translate(5 7)"/><path d="M266 96C280 90 300 94 312 92C298 110 280 132 266 150C282 146 300 150 324 140" style="stroke:var(--lgExtrude)" stroke-width="24" transform="translate(5 7)"/><path d="M266 96C280 90 300 94 312 92C298 110 280 132 266 150C282 146 300 150 324 140" stroke="#07060A" stroke-width="36"/><path d="M266 96C280 90 300 94 312 92C298 110 280 132 266 150C282 146 300 150 324 140" stroke="url(#bzFire)" stroke-width="24"/><path d="M266 96C280 90 300 94 312 92C298 110 280 132 266 150C282 146 300 150 324 140" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="4" transform="translate(-3 -4)"/></g><g transform="rotate(-10 190 120)"><ellipse cx="190" cy="120" rx="178" ry="40" stroke="#07060A" stroke-width="14" clip-path="url(#bzFront)"/><ellipse cx="190" cy="120" rx="178" ry="40" style="stroke:var(--accent)" stroke-width="6" clip-path="url(#bzFront)"/></g></g><path transform="translate(352 82) scale(1.6)" fill="#FFFFFF" d="M0 -14C2 -3 3 -2 14 0C3 2 2 3 0 14C-2 3 -3 2 -14 0C-3 -2 -2 -3 0 -14Z"/><path transform="translate(330 58) scale(0.6)" style="fill:var(--lgStar)" d="M0 -14C2 -3 3 -2 14 0C3 2 2 3 0 14C-2 3 -3 2 -14 0C-3 -2 -2 -3 0 -14Z"/><path transform="translate(26 70) scale(0.7)" fill="#FFFFFF" d="M0 -14C2 -3 3 -2 14 0C3 2 2 3 0 14C-2 3 -3 2 -14 0C-3 -2 -2 -3 0 -14Z"/><text x="194" y="242" text-anchor="middle" font-family="Archivo Black, Impact, sans-serif" font-size="30" letter-spacing="13" fill="url(#bzChrome)">TWEAKS</text><path d="M34 231H62M326 231H354" style="stroke:var(--accent)" stroke-width="3" stroke-linecap="round"/></svg>
+    <h1><span class="grad">ready to play.</span></h1>
+    <p class="sub">Begz Tweaks is a Windows tweaker for Fortnite, Siege, CS2 and Valorant players. It shows every change before it makes it, saves the old value first, and one click puts it all back.</p>
+    <div class="cta">
+      <a class="btn blue" data-link="download" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M4 20h16"/></svg>Download free</a>
+      <a class="btn go" data-link="pro" href="#pricing"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Get Pro</a>
+    </div>
+    <div class="meta">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Windows 10 and 11</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Free to try</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>Undo is always free</span>
+    </div>
+  </div>
+  <div class="shot"><img src="home.webp" width="1440" height="900" alt="The Begz Tweaks home screen: boost score, hardware overview and live CPU, GPU, memory and ping stats"></div>
+</div></header>
+
+<div class="strip"><div class="wrap">
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg><p><b>Undo everything</b><span>Old values and a restore point are saved before any change.</span></p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><p><b>No passwords, no accounts</b><span>It never reads your Discord, browser or logins.</span></p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg><p><b>A live log</b><span>Every command it runs shows up on the Trust page.</span></p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><p><b>No game hacks</b><span>No injecting, no game memory. Only Windows and settings files.</span></p></div>
+</div></div>
+
+<section class="band" id="features"><div class="wrap">
+  <div class="head"><h2>everything in one app.</h2><p class="sub">Windows tweaks, frame caps, ping fixes and pro settings, with a backup behind every switch.</p></div>
+  <div class="row"><div class="txt"><h3>Tweaks with a boost slider</h3><p class="sub">Slide from Stock to Light, Balanced or Max. Every tweak says what it does, what it changes, and how to undo it.</p><ul><li>Ultimate power plan, Game Bar and background apps off</li><li>Raw mouse input, USB power saving off, Game Mode</li><li>Fast DNS, Wi-Fi full power, less telemetry</li></ul></div><div class="shot"><img src="tweaks.webp" loading="lazy" width="1440" height="900" alt="The Tweaks page with the boost level slider and tweak switches"></div></div>
+  <div class="row"><div class="txt"><h3>Unlock your FPS</h3><p class="sub">Shows if your monitor runs slower than it can, then sets the frame cap right inside each game's settings file.</p><div class="games"><span>Fortnite</span><span>CS2</span><span>Rainbow Six Siege</span></div><ul><li>Fixes the "stuck at 200 FPS" lock</li><li>Records 45 seconds of play to show what's holding you back</li></ul></div><div class="shot"><img src="fps.webp" loading="lazy" width="1440" height="900" alt="The FPS page with frame caps for Fortnite, CS2 and Rainbow Six Siege"></div></div>
+  <div class="row"><div class="txt"><h3>Find out where your lag comes from</h3><p class="sub">The ping doctor tests your router and the internet separately, so you know if it's your house or your provider. Then it pings every game-server region.</p><ul><li>Packet loss and jitter, in plain words</li><li>Your best region from Virginia to Sydney</li></ul></div><div class="shot"><img src="ping.webp" loading="lazy" width="1440" height="900" alt="Game server ping results for ten regions with the best one highlighted"></div></div>
+  <div class="row"><div class="txt"><h3>Play on the pros' settings</h3><p class="sub">220+ pros and creators with sensitivity, DPI and graphics, matched to your own mouse DPI. Colors, controller settings and Siege sens are included too.</p><ul><li>Peterbot, Clix, Bugha, shxrk, TenZ, Shaiiko and more</li><li>A stick drift check for controller players</li><li>Unlocked with Begz Pro</li></ul></div><div class="shot"><img src="pros.webp" loading="lazy" width="1440" height="900" alt="The Pros page with featured pro settings cards"></div></div>
+</div></section>
+
+<section class="band" id="pros" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>steal a pro's sens.</h2><p class="sub">Every pro and creator in the app. Begz Pro unlocks their sens, DPI and colors, converted to feel the same on your mouse.</p></div>
+  <div class="pro">
+    <div class="tools">
+      <label class="field"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search a pro or team" aria-label="Search pros"></label>
+            <div class="tabs" id="tabs" role="group" aria-label="Game"></div>
+    </div>
+    <div class="unlock"><span>Sens, DPI and colors are part of Begz Pro. Tap a blurred number to get it.</span><a class="btn go" data-link="pro" href="#pricing" style="min-height:42px">Get Pro</a></div>
+    <div class="scroll"><table><thead><tr><th>Player</th><th class="hide-sm">Team</th><th>Game</th><th class="num">DPI</th><th class="num">Sens</th><th class="num">At your DPI</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="more"><span class="small" id="count"></span><button class="btn" id="moreBtn" type="button" style="min-height:42px">Show more</button></div>
+    <p class="small" style="margin-top:10px">Settings from ProSettings.net and players' own posts, November 2026. Pros change settings often.</p>
+  </div>
+</div></section>
+
+<section class="band" id="pricing" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>try it free. unlock it all with pro.</h2></div>
+  <div class="plans">
+    <div class="plan"><h3>Free</h3><div class="price">$0</div><p class="small" style="margin-top:-6px">Try the app and see what Pro would change.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>Live stats</b> and your hardware overview</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>1 starter tweak:</b> the Ultimate power plan</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>The pro list,</b> names only</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>Cleanup scan</b> to see how much junk you have</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>Undo and restore,</b> always</span></li>
+      </ul>
+      <a class="btn blue" data-link="download" href="#download">Download free</a></div>
+    <div class="plan pro2"><h3>Begz Pro</h3><div class="price" id="price">One-time<small>pay once, keep it</small></div>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>All 220+ pro settings:</b> sens, DPI and colors, matched to your mouse</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>Every tweak,</b> plus the Light, Balanced and Max boost levels</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>One-click Optimize</b></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>Ping doctor</b> and game server ping for every region</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>FPS caps and unlocks</b> for Fortnite, CS2 and Siege</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>Game presets</b> and one-click pro sens</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>GPU colors</b> from the pros (NVIDIA and AMD)</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg><span><b>Stick drift check,</b> FPS recorder and cleanup</span></li>
+      </ul>
+      <a class="btn go" data-link="pro" href="#pricing">Get Pro</a>
+      <p class="small">Your key comes by email right after you pay. Paste it into the app. Works on 1 PC.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="faq" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>questions.</h2></div>
+  <div class="faq">
+    <details><summary>Is it safe? Is it a virus or a RAT?</summary><p>It only changes Windows settings and game settings files, and it saves the old value first. It never asks for passwords and never reads your Discord, browser or logins. The Trust page shows a live log of every command it runs, and only uses the internet for update checks, your Pro key and ping tests you start. Only download it from this site.</p></details>
+    <details><summary>Windows says "Windows protected your PC". Why?</summary><p>New apps from small creators show that warning until enough people have downloaded them, because the app isn't signed with a paid certificate yet. Click More info, then Run anyway. You never need to turn off your antivirus, and if someone tells you to, don't.</p></details>
+    <details><summary>Can I get banned for using it?</summary><p>Begz Tweaks never touches a game while it's running, never injects code and never reads game memory. It changes Windows settings and the same settings files the games' own menus write to. It won't edit a game's file while that game is open.</p></details>
+    <details><summary>How do I undo everything?</summary><p>Open the Restore page and press Undo all changes. Every tweak goes back to its old value and game files are restored from backup. It also makes a Windows restore point before the first change. Undo is always free, even without Pro.</p></details>
+    <details><summary>How do updates work?</summary><p>When you open the app, it checks for a new version. If there is one, it asks before downloading anything. Your tweaks and backups stay when you update.</p></details>
+    <details><summary>Can I use Pro on two PCs?</summary><p>A Pro key works on 1 PC. To switch PCs, open the Trust page on the old PC and press Move Pro to another PC, then paste the key on the new one.</p></details>
+    <details><summary>Will it really give me more FPS?</summary><p>It depends on your PC. The biggest wins usually come from the frame cap, the power plan, turning off background recording and running your monitor at its real refresh rate. The app shows what changed so you can test it in a match.</p></details>
+  </div>
+</div></section>
+
+<section class="close" id="download"><div class="wrap">
+  <h2><span class="grad">go boost your pc.</span></h2>
+  <p class="sub" style="margin:16px auto 0">Free to download for Windows 10 and 11. Pro unlocks everything with a one-time payment.</p>
+  <div class="cta"><a class="btn blue" data-link="download" href="#download">Download free</a><a class="btn go" data-link="pro" href="#pricing">Get Pro</a></div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>Begz Tweaks by noahbegz. Not affiliated with Epic Games, Ubisoft, Valve, Riot or Microsoft.</span>
+  <span style="display:flex;gap:18px"><a data-link="tiktok" href="https://www.tiktok.com/@noahbegz">TikTok</a><a data-link="github" href="#download">GitHub</a></span>
+</div></footer>
+
+<script>
+{
+// ===== Your links: change these three, then upload =====
+const LINKS = {
+  download: 'https://github.com/noahbegz/begz-tweaks/releases/latest',
+  pro: '',          // your Payhip product link, e.g. https://payhip.com/b/AbCd
+  github: 'https://github.com/noahbegz/begz-tweaks',
+};
+const PRICE = '';   // e.g. '$9.99' to show the price on the Pro card
+// =======================================================
+for (const a of document.querySelectorAll('[data-link]')) {
+  const u = LINKS[a.dataset.link];
+  if (u && !u.includes('noahbegz')) { a.href = u; if (/^https:/.test(u)) { a.target = '_blank'; a.rel = 'noopener'; } }
+}
+if (PRICE) document.getElementById('price').innerHTML = `${PRICE}<small>one-time</small>`;
+
+const P = [{"game": "Fortnite", "nm": "Cooper", "team": "Dignitas"}, {"game": "Fortnite", "nm": "Bucke", "team": "Dignitas"}, {"game": "Fortnite", "nm": "Khanada", "team": "Dignitas"}, {"game": "Fortnite", "nm": "OliverOG", "team": "Dignitas"}, {"game": "Fortnite", "nm": "Ark", "team": "Dignitas"}, {"game": "Fortnite", "nm": "MrSavage", "team": "XSET"}, {"game": "Fortnite", "nm": "Clix", "team": "XSET"}, {"game": "Fortnite", "nm": "Reet", "team": "XSET"}, {"game": "Fortnite", "nm": "Veno", "team": "XSET"}, {"game": "Fortnite", "nm": "Muz", "team": "XSET"}, {"game": "Fortnite", "nm": "ilyynina", "team": "XSET"}, {"game": "Fortnite", "nm": "Kjaer", "team": "Manchester City Esports"}, {"game": "Fortnite", "nm": "acorn", "team": "Twisted Minds"}, {"game": "Fortnite", "nm": "Nikof", "team": "Gentle Mates"}, {"game": "Fortnite", "nm": "Gotaga", "team": "Gentle Mates"}, {"game": "Fortnite", "nm": "Vanyak3kk", "team": "Gentle Mates"}, {"game": "Fortnite", "nm": "MariusCOW", "team": "Gentle Mates"}, {"game": "Fortnite", "nm": "Vergo", "team": "Gentle Mates"}, {"game": "Fortnite", "nm": "Rax", "team": "Gentle Mates"}, {"game": "Fortnite", "nm": "Queasy", "team": "Team Vitality"}, {"game": "Fortnite", "nm": "shxrk", "team": "Aurora"}, {"game": "Fortnite", "nm": "Th0masHD", "team": "Virtus.pro"}, {"game": "Fortnite", "nm": "Felipersa", "team": "Team Liquid"}, {"game": "Fortnite", "nm": "916Gon", "team": "FURIA"}, {"game": "Fortnite", "nm": "Salko", "team": "Fnatic"}, {"game": "Fortnite", "nm": "Malibuca", "team": "BIG"}, {"game": "Fortnite", "nm": "vicotryona", "team": "BIG"}, {"game": "Fortnite", "nm": "Eomzo", "team": "Elite Esports"}, {"game": "Fortnite", "nm": "Phzin", "team": "FUT Esports"}, {"game": "Fortnite", "nm": "Hris", "team": "BK ROG Esports"}, {"game": "Fortnite", "nm": "Pulga", "team": "w7m esports"}, {"game": "Fortnite", "nm": "J4vix", "team": "KPI Gaming"}, {"game": "Fortnite", "nm": "juu", "team": "Fokus Clan"}, {"game": "Fortnite", "nm": "JannisZ", "team": "CGN Esports"}, {"game": "Fortnite", "nm": "Koyota", "team": "ZETA DIVISION"}, {"game": "Fortnite", "nm": "Vadeal", "team": "Wave Esports"}, {"game": "Fortnite", "nm": "sanjog", "team": "JFT Esports"}, {"game": "Fortnite", "nm": "Tinka", "team": "JFT Esports"}, {"game": "Fortnite", "nm": "LOLiTO FDEZ", "team": "Giants"}, {"game": "Fortnite", "nm": "Jesse", "team": "X2 Twins"}, {"game": "Fortnite", "nm": "Jordan", "team": "X2 Twins"}, {"game": "Fortnite", "nm": "Demus", "team": "T1"}, {"game": "Fortnite", "nm": "Darm", "team": "T1"}, {"game": "Fortnite", "nm": "Hamlinz", "team": "NRG"}, {"game": "Fortnite", "nm": "Ajerss", "team": "Gen.G"}, {"game": "Fortnite", "nm": "Ritual", "team": "Gen.G"}, {"game": "Fortnite", "nm": "CouRage", "team": "100 Thieves"}, {"game": "Fortnite", "nm": "Ghonzo", "team": "Solary"}, {"game": "Fortnite", "nm": "Adapter", "team": "Geekay Esports"}, {"game": "Fortnite", "nm": "FKS", "team": "Geekay Esports"}, {"game": "Fortnite", "nm": "Wheat", "team": "FLC"}, {"game": "Fortnite", "nm": "Eclipse27", "team": "FLC"}, {"game": "Fortnite", "nm": "F1N4IK", "team": "FLC"}, {"game": "Fortnite", "nm": "Volx", "team": "PWR"}, {"game": "Fortnite", "nm": "anon", "team": "PWR"}, {"game": "Fortnite", "nm": "resignz", "team": "PWR"}, {"game": "Fortnite", "nm": "Worthy", "team": "PWR"}, {"game": "Fortnite", "nm": "alex", "team": "PWR"}, {"game": "Fortnite", "nm": "Laizen", "team": "Paps Esport"}, {"game": "Fortnite", "nm": "Marco", "team": "Northern Star Gaming"}, {"game": "Fortnite", "nm": "Piz", "team": "Samsung Morning Stars"}, {"game": "Fortnite", "nm": "Pixie", "team": "Team Havok"}, {"game": "Fortnite", "nm": "Swizzy", "team": "Team Havok"}, {"game": "Fortnite", "nm": "IDROP", "team": "Team Havok"}, {"game": "Fortnite", "nm": "Wox", "team": "Team Havok"}, {"game": "Fortnite", "nm": "pixx", "team": "Team Havok"}, {"game": "Fortnite", "nm": "Tjino", "team": "Team Havok"}, {"game": "Fortnite", "nm": "PabloWingu", "team": "Team Havok"}, {"game": "Fortnite", "nm": "Sky", "team": "All Gamers"}, {"game": "Fortnite", "nm": "Scroll", "team": "All Gamers"}, {"game": "Fortnite", "nm": "cxltures", "team": "Xen"}, {"game": "Fortnite", "nm": "Fazer", "team": "ShindeN"}, {"game": "Fortnite", "nm": "Hero", "team": "Al Ula"}, {"game": "Fortnite", "nm": "Stryker", "team": "Gremio Esports"}, {"game": "Fortnite", "nm": "kombek", "team": "GameWard"}, {"game": "Fortnite", "nm": "Stizo", "team": "GameWard"}, {"game": "Fortnite", "nm": "Typical Gamer", "team": "JOGO"}, {"game": "Fortnite", "nm": "Oatley", "team": "JOGO"}, {"game": "Fortnite", "nm": "1LUSHA", "team": "Lyost Esport"}, {"game": "Fortnite", "nm": "Werex", "team": "Lyost Esport"}, {"game": "Fortnite", "nm": "Momsy", "team": "Lyost Esport"}, {"game": "Fortnite", "nm": "Andilex", "team": "MGA Esport"}, {"game": "Fortnite", "nm": "POW3R", "team": "NOVO Esports"}, {"game": "Fortnite", "nm": "Rad3on", "team": "NOVO Esports"}, {"game": "Fortnite", "nm": "Kami", "team": "ROC Esports"}, {"game": "Fortnite", "nm": "Peterbot", "team": ""}, {"game": "Fortnite", "nm": "Bugha", "team": ""}, {"game": "Valorant", "nm": "benjyfishy", "team": "Team Heretics"}, {"game": "Valorant", "nm": "SirMaza", "team": "Team Heretics"}, {"game": "Valorant", "nm": "RieNs", "team": "Team Heretics"}, {"game": "Valorant", "nm": "t3xture", "team": "Gen.G"}, {"game": "Valorant", "nm": "MaKo", "team": "Gen.G"}, {"game": "Valorant", "nm": "Lakia", "team": "Gen.G"}, {"game": "Valorant", "nm": "Karon", "team": "Gen.G"}, {"game": "Valorant", "nm": "ZynX", "team": "Gen.G"}, {"game": "Valorant", "nm": "Dambi", "team": "Gen.G"}, {"game": "Valorant", "nm": "kiNgg", "team": "Leviatan"}, {"game": "Valorant", "nm": "spikeziN", "team": "Leviatan"}, {"game": "Valorant", "nm": "Sato", "team": "Leviatan"}, {"game": "Valorant", "nm": "Lukxo", "team": "Leviatan"}, {"game": "Valorant", "nm": "Neon", "team": "Leviatan"}, {"game": "Valorant", "nm": "Blowz", "team": "Leviatan"}, {"game": "Valorant", "nm": "trent", "team": "G2 Esports"}, {"game": "Valorant", "nm": "leaf", "team": "G2 Esports"}, {"game": "Valorant", "nm": "Shanks", "team": "G2 Esports"}, {"game": "Valorant", "nm": "jawgemo", "team": "G2 Esports"}, {"game": "Valorant", "nm": "PROD", "team": "Fnatic"}, {"game": "Valorant", "nm": "Cloud", "team": "Fnatic"}, {"game": "Valorant", "nm": "kaajak", "team": "Fnatic"}, {"game": "Valorant", "nm": "Veqaj", "team": "Fnatic"}, {"game": "Valorant", "nm": "Lothar", "team": "DRX"}, {"game": "Valorant", "nm": "BeYN", "team": "DRX"}, {"game": "Valorant", "nm": "free1ng", "team": "DRX"}, {"game": "Valorant", "nm": "Yong", "team": "DRX"}, {"game": "Valorant", "nm": "Flicker", "team": "DRX"}, {"game": "Valorant", "nm": "johnqt", "team": "Sentinels"}, {"game": "Valorant", "nm": "tarik", "team": "Sentinels"}, {"game": "Valorant", "nm": "JonahP", "team": "Sentinels"}, {"game": "Valorant", "nm": "OXY", "team": "Sentinels"}, {"game": "Valorant", "nm": "Keiko", "team": "Sentinels"}, {"game": "Valorant", "nm": "reduxx", "team": "Sentinels"}, {"game": "Valorant", "nm": "cortezia", "team": "Sentinels"}, {"game": "Valorant", "nm": "canezerra", "team": "Sentinels"}, {"game": "Valorant", "nm": "brawk", "team": "Sentinels"}, {"game": "Valorant", "nm": "Jerrwin", "team": "Sentinels"}, {"game": "Valorant", "nm": "f0rsakeN", "team": "Paper Rex"}, {"game": "Valorant", "nm": "something", "team": "Paper Rex"}, {"game": "Valorant", "nm": "cgrs", "team": "Paper Rex"}, {"game": "Valorant", "nm": "Primmie", "team": "Paper Rex"}, {"game": "Valorant", "nm": "PatMen", "team": "Paper Rex"}, {"game": "Valorant", "nm": "Invy", "team": "Paper Rex"}, {"game": "Valorant", "nm": "Cryocells", "team": "100 Thieves"}, {"game": "Valorant", "nm": "Asuna", "team": "100 Thieves"}, {"game": "Valorant", "nm": "bang", "team": "100 Thieves"}, {"game": "Valorant", "nm": "Nadeshot", "team": "100 Thieves"}, {"game": "Valorant", "nm": "timotino", "team": "100 Thieves"}, {"game": "Valorant", "nm": "vora", "team": "100 Thieves"}, {"game": "Valorant", "nm": "mimi", "team": "G2 Gozen"}, {"game": "Valorant", "nm": "DaviH", "team": "LOUD"}, {"game": "Valorant", "nm": "Tkzin", "team": "LOUD"}, {"game": "Valorant", "nm": "Darker", "team": "LOUD"}, {"game": "Valorant", "nm": "erde", "team": "LOUD"}, {"game": "Valorant", "nm": "aspas", "team": "FUT Esports"}, {"game": "Valorant", "nm": "MrFalin", "team": "FUT Esports"}, {"game": "Valorant", "nm": "qRaxs", "team": "FUT Esports"}, {"game": "Valorant", "nm": "yetujey", "team": "FUT Esports"}, {"game": "Valorant", "nm": "Wo0t", "team": "FUT Esports"}, {"game": "Valorant", "nm": "TenZ", "team": "T1"}, {"game": "Valorant", "nm": "Meteor", "team": "T1"}, {"game": "Valorant", "nm": "BuZz", "team": "T1"}, {"game": "Valorant", "nm": "xccurate", "team": "T1"}, {"game": "Valorant", "nm": "crashies", "team": "T1"}, {"game": "Valorant", "nm": "stax", "team": "T1"}, {"game": "Valorant", "nm": "Carpe", "team": "T1"}, {"game": "Valorant", "nm": "Munchkin", "team": "T1"}, {"game": "Valorant", "nm": "iZu", "team": "T1"}, {"game": "Valorant", "nm": "Less", "team": "KR\u00dc Esports"}, {"game": "Valorant", "nm": "mwzera", "team": "KR\u00dc Esports"}, {"game": "Valorant", "nm": "adverso", "team": "KR\u00dc Esports"}, {"game": "Valorant", "nm": "Saadhak", "team": "KR\u00dc Esports"}, {"game": "Valorant", "nm": "heat", "team": "KR\u00dc Esports"}, {"game": "Valorant", "nm": "Dantedeu5", "team": "KR\u00dc Esports"}, {"game": "Valorant", "nm": "ethan", "team": "NRG"}, {"game": "Valorant", "nm": "mada", "team": "NRG"}, {"game": "Valorant", "nm": "skuba", "team": "NRG"}, {"game": "Valorant", "nm": "Xdll", "team": "ZETA DIVISION"}, {"game": "Valorant", "nm": "SugarZ3ro", "team": "ZETA DIVISION"}, {"game": "Valorant", "nm": "Laz", "team": "ZETA DIVISION"}, {"game": "Valorant", "nm": "eko", "team": "ZETA DIVISION"}, {"game": "Valorant", "nm": "SyouTa", "team": "ZETA DIVISION"}, {"game": "Valorant", "nm": "nAts", "team": "Team Liquid"}, {"game": "Valorant", "nm": "ShahZaM", "team": "Team Liquid"}, {"game": "Valorant", "nm": "frttt", "team": "Team Liquid"}, {"game": "Valorant", "nm": "Mendo", "team": "Team Liquid"}, {"game": "Valorant", "nm": "kamo", "team": "Team Liquid"}, {"game": "Valorant", "nm": "Kicks", "team": "Team Liquid"}, {"game": "Valorant", "nm": "Wayne", "team": "Team Liquid"}, {"game": "Valorant", "nm": "Zekken", "team": "MIBR"}, {"game": "Valorant", "nm": "nzr", "team": "MIBR"}, {"game": "Valorant", "nm": "Mazino", "team": "MIBR"}, {"game": "Valorant", "nm": "tex", "team": "MIBR"}, {"game": "Valorant", "nm": "tteuw", "team": "MIBR"}, {"game": "Valorant", "nm": "Verno", "team": "MIBR"}, {"game": "Valorant", "nm": "Smoggy", "team": "Bilibili Gaming"}, {"game": "Valorant", "nm": "Knight", "team": "Bilibili Gaming"}, {"game": "Valorant", "nm": "whzy", "team": "Bilibili Gaming"}, {"game": "Valorant", "nm": "rushia", "team": "Bilibili Gaming"}, {"game": "CS2", "nm": "ZywOo", "team": "Team Vitality"}, {"game": "CS2", "nm": "ropz", "team": "Team Vitality"}, {"game": "CS2", "nm": "jL", "team": "Team Vitality"}, {"game": "CS2", "nm": "apEX", "team": "Team Vitality"}, {"game": "CS2", "nm": "donk", "team": "Team Spirit"}, {"game": "CS2", "nm": "sh1ro", "team": "Team Spirit"}, {"game": "CS2", "nm": "m0NESY", "team": "Falcons Esports"}, {"game": "CS2", "nm": "NiKo", "team": "Falcons Esports"}, {"game": "CS2", "nm": "karrigan", "team": "Falcons Esports"}, {"game": "CS2", "nm": "kyousuke", "team": "Falcons Esports"}, {"game": "CS2", "nm": "XANTARES", "team": "Aurora"}, {"game": "CS2", "nm": "b1t", "team": "Natus Vincere"}, {"game": "CS2", "nm": "w0nderful", "team": "Natus Vincere"}, {"game": "CS2", "nm": "Twistzz", "team": "FaZe Clan"}, {"game": "CS2", "nm": "Frozen", "team": "FaZe Clan"}, {"game": "CS2", "nm": "olofmeister", "team": "FaZe Clan"}, {"game": "CS2", "nm": "EliGE", "team": "Team Liquid"}, {"game": "CS2", "nm": "NAF", "team": "Team Liquid"}, {"game": "CS2", "nm": "huNter", "team": "G2 Esports"}, {"game": "Siege", "nm": "Shaiiko", "team": "G2 Esports"}, {"game": "Siege", "nm": "Beaulo", "team": "Retired"}, {"game": "Siege", "nm": "Spoit", "team": "Shopify Rebellion"}, {"game": "Siege", "nm": "Pengu", "team": "Content Creator"}, {"game": "Siege", "nm": "Jynxzi", "team": "Content Creator"}, {"game": "Siege", "nm": "Paluh", "team": "w7m esports"}, {"game": "Siege", "nm": "KingGeorge", "team": "Content Creator"}, {"game": "Siege", "nm": "BENJAMASTER", "team": "G2 Esports"}, {"game": "Siege", "nm": "supr", "team": "Shopify Rebellion"}, {"game": "Siege", "nm": "MacieJay", "team": "Content Creator"}, {"game": "Siege", "nm": "SHA77E", "team": "Content Creator"}, {"game": "Siege", "nm": "Bullet1", "team": "Dplus KIA"}, {"game": "Siege", "nm": "CTZN", "team": "Team Secret"}, {"game": "Siege", "nm": "Alem4o", "team": "G2 Esports"}, {"game": "Siege", "nm": "LeonGids", "team": "Fnatic"}, {"game": "Siege", "nm": "njr", "team": "DarkZero Esports"}];
+const st = { q: '', g: 'All', n: 12 };
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const games = ['All', ...new Set(P.map((p) => p.game))];
+const tabs = document.getElementById('tabs');
+tabs.innerHTML = games.map((g) => `<button type="button" data-g="${esc(g)}" aria-pressed="${g === st.g}">${esc(g)}</button>`).join('');
+const L = '<a class="lock" href="#pricing" data-pro aria-label="Locked. Get Begz Pro">88.8</a>';
+const draw = () => {
+  const q = st.q.toLowerCase();
+  const all = P.filter((p) => (st.g === 'All' || p.game === st.g) && (p.nm + ' ' + p.team).toLowerCase().includes(q));
+  const show = all.slice(0, st.n);
+  document.getElementById('rows').innerHTML = show.map((p) => `<tr><td><b>${esc(p.nm)}</b></td><td class="hide-sm">${esc(p.team)}</td><td><span class="gtag">${esc(p.game)}</span></td><td class="num">${L}</td><td class="num">${L}</td><td class="num"><span class="you">${L}</span></td></tr>`).join('') || '<tr><td colspan="6" style="color:var(--mute)">No pro matches that. Try a team name.</td></tr>';
+  document.getElementById('count').textContent = `${show.length} of ${all.length} shown`;
+  document.getElementById('moreBtn').style.display = all.length > show.length ? '' : 'none';
+};
+document.getElementById('q').addEventListener('input', (e) => { st.q = e.target.value; st.n = 12; draw(); });
+tabs.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; st.g = b.dataset.g; st.n = 12; for (const x of tabs.children) x.setAttribute('aria-pressed', x === b); draw(); });
+document.getElementById('moreBtn').addEventListener('click', () => { st.n += 24; draw(); });
+document.getElementById('rows').addEventListener('click', (e) => { const a = e.target.closest('[data-pro]'); if (a && LINKS.pro) { e.preventDefault(); window.open(LINKS.pro, '_blank', 'noopener'); } });
+draw();
+}
+</script>
+</body>
+</html>
